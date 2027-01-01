@@ -1,0 +1,25 @@
+name: Verify conic proofs
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run independent algebra checks
+        run: |
+          python3 -m pip install -r requirements.txt
+          python3 tests/check_algebra.py
+      - name: Install the toolchain manager
+        run: |
+          curl --fail --silent --show-error --location https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o "$RUNNER_TEMP/elan-init.sh"
+          sh "$RUNNER_TEMP/elan-init.sh" -y --default-toolchain none
+      - name: Build and audit axioms
+        run: bash scripts/check.sh
