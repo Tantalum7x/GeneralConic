@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "GeneralConic: a Lean 4 formalization and a MATLAB program for the eccentricity, foci and directrices of general conics"
+type: software
+license: MIT
+authors:
+  - family-names: Jia
+    given-names: Zipeng
+    affiliation: Beijing University of Posts and Telecommunications
+  - family-names: Jiang
+    given-names: Yan
+preferred-citation:
+  type: unpublished
+  title: "Unified Expressions for the Eccentricity, Foci, and Directrices of General Conics and Criteria for Degeneracy"
+  authors:
+    - family-names: Jia
+      given-names: Zipeng
+  year: 2027
