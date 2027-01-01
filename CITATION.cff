@@ -3,6 +3,7 @@ message: "If you use this software, please cite the paper below."
 title: "GeneralConic: a Lean 4 formalization and a MATLAB program for the eccentricity, foci and directrices of general conics"
 type: software
 license: MIT
+repository-code: "https://github.com/Tantalum7x/GeneralConic"
 authors:
   - family-names: Jia
     given-names: Zipeng
